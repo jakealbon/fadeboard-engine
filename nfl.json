@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-01T05:49:20Z",
+ "asof": "2026-12-02T02:42:09Z",
  "version": "nfl-1",
  "coef": [
   0.068,
@@ -41,8 +41,8 @@
    "gameday": "2026-12-06",
    "away": "GB",
    "home": "NO",
-   "line_home": 3.7,
-   "p_home": 0.3928
+   "line_home": 6.0,
+   "p_home": 0.3274
   },
   {
    "espn": "401873100",
@@ -104,8 +104,8 @@
    "gameday": "2026-12-06",
    "away": "BUF",
    "home": "NE",
-   "line_home": 6.0,
-   "p_home": 0.3276
+   "line_home": 8.4,
+   "p_home": 0.2671
   },
   {
    "espn": "401873106",
@@ -140,8 +140,8 @@
    "gameday": "2026-12-10",
    "away": "MIN",
    "home": "NE",
-   "line_home": -0.6,
-   "p_home": 0.5173
+   "line_home": 1.8,
+   "p_home": 0.4476
   }
  ],
  "ratings": {
