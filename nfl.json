@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-02T02:42:09Z",
+ "asof": "2026-12-03T02:25:16Z",
  "version": "nfl-1",
  "coef": [
   0.068,
@@ -142,6 +142,123 @@
    "home": "NE",
    "line_home": 1.8,
    "p_home": 0.4476
+  },
+  {
+   "espn": "401873110",
+   "game_id": "2026_14_ATL_CLE",
+   "gameday": "2026-12-13",
+   "away": "ATL",
+   "home": "CLE",
+   "line_home": -3.9,
+   "p_home": 0.6143
+  },
+  {
+   "espn": "401873111",
+   "game_id": "2026_14_CHI_MIA",
+   "gameday": "2026-12-13",
+   "away": "CHI",
+   "home": "MIA",
+   "line_home": 10.6,
+   "p_home": 0.2157
+  },
+  {
+   "espn": "401873112",
+   "game_id": "2026_14_DEN_NYJ",
+   "gameday": "2026-12-13",
+   "away": "DEN",
+   "home": "NYJ",
+   "line_home": 4.5,
+   "p_home": 0.3689
+  },
+  {
+   "espn": "401873113",
+   "game_id": "2026_14_HOU_WAS",
+   "gameday": "2026-12-13",
+   "away": "HOU",
+   "home": "WAS",
+   "line_home": 1.9,
+   "p_home": 0.4426
+  },
+  {
+   "espn": "401873114",
+   "game_id": "2026_14_IND_PHI",
+   "gameday": "2026-12-13",
+   "away": "IND",
+   "home": "PHI",
+   "line_home": -2.9,
+   "p_home": 0.5837
+  },
+  {
+   "espn": "401873119",
+   "game_id": "2026_14_KC_CIN",
+   "gameday": "2026-12-13",
+   "away": "KC",
+   "home": "CIN",
+   "line_home": -0.2,
+   "p_home": 0.5051
+  },
+  {
+   "espn": "401873115",
+   "game_id": "2026_14_NO_CAR",
+   "gameday": "2026-12-13",
+   "away": "NO",
+   "home": "CAR",
+   "line_home": -7.1,
+   "p_home": 0.7018
+  },
+  {
+   "espn": "401873116",
+   "game_id": "2026_14_TB_BAL",
+   "gameday": "2026-12-13",
+   "away": "TB",
+   "home": "BAL",
+   "line_home": -2.4,
+   "p_home": 0.5698
+  },
+  {
+   "espn": "401873117",
+   "game_id": "2026_14_TEN_DET",
+   "gameday": "2026-12-13",
+   "away": "TEN",
+   "home": "DET",
+   "line_home": -15.5,
+   "p_home": 0.874
+  },
+  {
+   "espn": "401873118",
+   "game_id": "2026_14_LAC_LV",
+   "gameday": "2026-12-13",
+   "away": "LAC",
+   "home": "LV",
+   "line_home": -4.7,
+   "p_home": 0.6364
+  },
+  {
+   "espn": "401873120",
+   "game_id": "2026_14_LA_SF",
+   "gameday": "2026-12-13",
+   "away": "LA",
+   "home": "SF",
+   "line_home": -2.0,
+   "p_home": 0.5594
+  },
+  {
+   "espn": "401873121",
+   "game_id": "2026_14_NYG_SEA",
+   "gameday": "2026-12-13",
+   "away": "NYG",
+   "home": "SEA",
+   "line_home": -5.9,
+   "p_home": 0.6698
+  },
+  {
+   "espn": "401873122",
+   "game_id": "2026_14_BUF_GB",
+   "gameday": "2026-12-13",
+   "away": "BUF",
+   "home": "GB",
+   "line_home": 6.2,
+   "p_home": 0.3227
   }
  ],
  "ratings": {
