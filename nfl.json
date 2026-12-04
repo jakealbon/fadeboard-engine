@@ -1,22 +1,13 @@
 {
- "asof": "2026-12-03T02:25:16Z",
+ "asof": "2026-12-04T04:23:20Z",
  "version": "nfl-1",
  "coef": [
-  0.068,
+  0.065,
   0.776,
-  17.996
+  18.003
  ],
  "fit_mae": 10.11,
  "games": [
-  {
-   "espn": "401873096",
-   "game_id": "2026_13_KC_LA",
-   "gameday": "2026-12-03",
-   "away": "KC",
-   "home": "LA",
-   "line_home": -3.3,
-   "p_home": 0.5973
-  },
   {
    "espn": "401873097",
    "game_id": "2026_13_CIN_CLE",
@@ -33,7 +24,7 @@
    "away": "DET",
    "home": "ATL",
    "line_home": 7.9,
-   "p_home": 0.2796
+   "p_home": 0.2795
   },
   {
    "espn": "401873099",
@@ -51,7 +42,7 @@
    "away": "JAX",
    "home": "CHI",
    "line_home": -0.7,
-   "p_home": 0.5197
+   "p_home": 0.5195
   },
   {
    "espn": "401873101",
@@ -60,7 +51,7 @@
    "away": "LAC",
    "home": "TB",
    "line_home": -6.3,
-   "p_home": 0.6793
+   "p_home": 0.6792
   },
   {
    "espn": "401873095",
@@ -69,7 +60,7 @@
    "away": "SF",
    "home": "NYG",
    "line_home": 5.9,
-   "p_home": 0.3309
+   "p_home": 0.3308
   },
   {
    "espn": "401873102",
@@ -87,7 +78,7 @@
    "away": "MIA",
    "home": "DEN",
    "line_home": -11.6,
-   "p_home": 0.8044
+   "p_home": 0.8042
   },
   {
    "espn": "401873104",
@@ -114,7 +105,7 @@
    "away": "CAR",
    "home": "MIN",
    "line_home": -5.2,
-   "p_home": 0.6511
+   "p_home": 0.6509
   },
   {
    "espn": "401873107",
@@ -123,7 +114,7 @@
    "away": "HOU",
    "home": "PIT",
    "line_home": -1.5,
-   "p_home": 0.5439
+   "p_home": 0.5438
   },
   {
    "espn": "401873108",
@@ -132,7 +123,7 @@
    "away": "DAL",
    "home": "SEA",
    "line_home": -6.4,
-   "p_home": 0.6812
+   "p_home": 0.681
   },
   {
    "espn": "401873109",
@@ -150,7 +141,7 @@
    "away": "ATL",
    "home": "CLE",
    "line_home": -3.9,
-   "p_home": 0.6143
+   "p_home": 0.6141
   },
   {
    "espn": "401873111",
@@ -176,8 +167,8 @@
    "gameday": "2026-12-13",
    "away": "HOU",
    "home": "WAS",
-   "line_home": 1.9,
-   "p_home": 0.4426
+   "line_home": 2.0,
+   "p_home": 0.4425
   },
   {
    "espn": "401873114",
@@ -185,8 +176,8 @@
    "gameday": "2026-12-13",
    "away": "IND",
    "home": "PHI",
-   "line_home": -2.9,
-   "p_home": 0.5837
+   "line_home": -2.8,
+   "p_home": 0.5835
   },
   {
    "espn": "401873119",
@@ -194,8 +185,8 @@
    "gameday": "2026-12-13",
    "away": "KC",
    "home": "CIN",
-   "line_home": -0.2,
-   "p_home": 0.5051
+   "line_home": 0.6,
+   "p_home": 0.4837
   },
   {
    "espn": "401873115",
@@ -204,7 +195,7 @@
    "away": "NO",
    "home": "CAR",
    "line_home": -7.1,
-   "p_home": 0.7018
+   "p_home": 0.7017
   },
   {
    "espn": "401873116",
@@ -213,7 +204,7 @@
    "away": "TB",
    "home": "BAL",
    "line_home": -2.4,
-   "p_home": 0.5698
+   "p_home": 0.5697
   },
   {
    "espn": "401873117",
@@ -222,7 +213,7 @@
    "away": "TEN",
    "home": "DET",
    "line_home": -15.5,
-   "p_home": 0.874
+   "p_home": 0.8739
   },
   {
    "espn": "401873118",
@@ -231,7 +222,7 @@
    "away": "LAC",
    "home": "LV",
    "line_home": -4.7,
-   "p_home": 0.6364
+   "p_home": 0.6363
   },
   {
    "espn": "401873120",
@@ -239,8 +230,8 @@
    "gameday": "2026-12-13",
    "away": "LA",
    "home": "SF",
-   "line_home": -2.0,
-   "p_home": 0.5594
+   "line_home": -2.7,
+   "p_home": 0.5801
   },
   {
    "espn": "401873121",
@@ -249,7 +240,7 @@
    "away": "NYG",
    "home": "SEA",
    "line_home": -5.9,
-   "p_home": 0.6698
+   "p_home": 0.6696
   },
   {
    "espn": "401873122",
@@ -258,21 +249,30 @@
    "away": "BUF",
    "home": "GB",
    "line_home": 6.2,
-   "p_home": 0.3227
+   "p_home": 0.3226
+  },
+  {
+   "espn": "401873123",
+   "game_id": "2026_14_PIT_JAX",
+   "gameday": "2026-12-14",
+   "away": "PIT",
+   "home": "JAX",
+   "line_home": -6.4,
+   "p_home": 0.6812
   }
  ],
  "ratings": {
   "BUF": 1667.9,
   "SF": 1657.8,
   "CHI": 1627.8,
-  "LA": 1611.1,
   "JAX": 1603.9,
   "SEA": 1601.7,
+  "KC": 1598.4,
   "MIN": 1598.2,
   "DET": 1593.1,
   "CIN": 1591.3,
+  "LA": 1589.8,
   "DEN": 1581.5,
-  "KC": 1577.1,
   "PIT": 1564.0,
   "NE": 1538.5,
   "HOU": 1533.6,
