@@ -1,22 +1,13 @@
 {
- "asof": "2026-12-07T13:35:01Z",
+ "asof": "2026-12-08T04:25:57Z",
  "version": "nfl-1",
  "coef": [
-  0.079,
-  0.787,
-  17.508
+  0.08,
+  0.79,
+  17.419
  ],
- "fit_mae": 10.1,
+ "fit_mae": 10.11,
  "games": [
-  {
-   "espn": "401873108",
-   "game_id": "2026_13_DAL_SEA",
-   "gameday": "2026-12-07",
-   "away": "DAL",
-   "home": "SEA",
-   "line_home": -6.4,
-   "p_home": 0.6825
-  },
   {
    "espn": "401873109",
    "game_id": "2026_14_MIN_NE",
@@ -24,7 +15,7 @@
    "away": "MIN",
    "home": "NE",
    "line_home": -0.3,
-   "p_home": 0.5084
+   "p_home": 0.5083
   },
   {
    "espn": "401873110",
@@ -33,7 +24,7 @@
    "away": "ATL",
    "home": "CLE",
    "line_home": -6.0,
-   "p_home": 0.6715
+   "p_home": 0.6718
   },
   {
    "espn": "401873111",
@@ -42,7 +33,7 @@
    "away": "CHI",
    "home": "MIA",
    "line_home": 12.2,
-   "p_home": 0.1828
+   "p_home": 0.1825
   },
   {
    "espn": "401873112",
@@ -51,7 +42,7 @@
    "away": "DEN",
    "home": "NYJ",
    "line_home": 5.4,
-   "p_home": 0.3434
+   "p_home": 0.3433
   },
   {
    "espn": "401873113",
@@ -60,7 +51,7 @@
    "away": "HOU",
    "home": "WAS",
    "line_home": 2.2,
-   "p_home": 0.4349
+   "p_home": 0.4351
   },
   {
    "espn": "401873114",
@@ -69,7 +60,7 @@
    "away": "IND",
    "home": "PHI",
    "line_home": -2.8,
-   "p_home": 0.583
+   "p_home": 0.5832
   },
   {
    "espn": "401873119",
@@ -78,7 +69,7 @@
    "away": "KC",
    "home": "CIN",
    "line_home": 2.1,
-   "p_home": 0.4379
+   "p_home": 0.4381
   },
   {
    "espn": "401873115",
@@ -87,7 +78,7 @@
    "away": "NO",
    "home": "CAR",
    "line_home": -4.8,
-   "p_home": 0.6385
+   "p_home": 0.6389
   },
   {
    "espn": "401873116",
@@ -96,7 +87,7 @@
    "away": "TB",
    "home": "BAL",
    "line_home": -1.7,
-   "p_home": 0.551
+   "p_home": 0.5514
   },
   {
    "espn": "401873117",
@@ -105,7 +96,7 @@
    "away": "TEN",
    "home": "DET",
    "line_home": -14.8,
-   "p_home": 0.8635
+   "p_home": 0.8639
   },
   {
    "espn": "401873118",
@@ -114,7 +105,7 @@
    "away": "LAC",
    "home": "LV",
    "line_home": -5.2,
-   "p_home": 0.6491
+   "p_home": 0.6497
   },
   {
    "espn": "401873120",
@@ -123,7 +114,7 @@
    "away": "LA",
    "home": "SF",
    "line_home": -3.9,
-   "p_home": 0.6132
+   "p_home": 0.6137
   },
   {
    "espn": "401873121",
@@ -131,8 +122,8 @@
    "gameday": "2026-12-13",
    "away": "NYG",
    "home": "SEA",
-   "line_home": -6.8,
-   "p_home": 0.6917
+   "line_home": -7.3,
+   "p_home": 0.7048
   },
   {
    "espn": "401873122",
@@ -141,7 +132,7 @@
    "away": "BUF",
    "home": "GB",
    "line_home": 4.9,
-   "p_home": 0.3584
+   "p_home": 0.3583
   },
   {
    "espn": "401873123",
@@ -150,7 +141,7 @@
    "away": "PIT",
    "home": "JAX",
    "line_home": -4.6,
-   "p_home": 0.6331
+   "p_home": 0.633
   },
   {
    "espn": "401873124",
@@ -159,16 +150,16 @@
    "away": "SF",
    "home": "LAC",
    "line_home": 13.8,
-   "p_home": 0.1542
+   "p_home": 0.154
   }
  ],
  "ratings": {
   "SF": 1671.1,
   "BUF": 1653.8,
   "CHI": 1644.2,
+  "SEA": 1616.0,
   "MIN": 1609.3,
   "DET": 1603.3,
-  "SEA": 1601.7,
   "KC": 1598.4,
   "DEN": 1590.2,
   "LA": 1589.8,
@@ -181,10 +172,10 @@
   "NYG": 1498.2,
   "CLE": 1492.2,
   "CAR": 1472.6,
-  "DAL": 1469.6,
   "WAS": 1466.0,
   "TB": 1465.0,
   "BAL": 1457.8,
+  "DAL": 1455.2,
   "LV": 1438.1,
   "PHI": 1436.0,
   "ATL": 1419.2,
