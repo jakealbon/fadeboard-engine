@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08T18:34:39Z",
+ "asof": "2026-12-09T05:50:51Z",
  "version": "nfl-1",
  "coef": [
   0.08,
@@ -151,6 +151,24 @@
    "home": "LAC",
    "line_home": 13.8,
    "p_home": 0.154
+  },
+  {
+   "espn": "401873125",
+   "game_id": "2026_15_SEA_PHI",
+   "gameday": "2026-12-19",
+   "away": "SEA",
+   "home": "PHI",
+   "line_home": 7.8,
+   "p_home": 0.2829
+  },
+  {
+   "espn": "401873126",
+   "game_id": "2026_15_CHI_BUF",
+   "gameday": "2026-12-19",
+   "away": "CHI",
+   "home": "BUF",
+   "line_home": -3.6,
+   "p_home": 0.6056
   }
  ],
  "ratings": {
