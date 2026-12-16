@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-15T12:02:17Z",
+ "asof": "2026-12-16T05:58:17Z",
  "version": "nfl-1",
  "coef": [
   0.1,
@@ -187,6 +187,24 @@
    "home": "SEA",
    "line_home": -4.2,
    "p_home": 0.6218
+  },
+  {
+   "espn": "401873145",
+   "game_id": "2026_16_CIN_IND",
+   "gameday": "2026-12-26",
+   "away": "CIN",
+   "home": "IND",
+   "line_home": 5.1,
+   "p_home": 0.3527
+  },
+  {
+   "espn": "401873147",
+   "game_id": "2026_16_WAS_MIN",
+   "gameday": "2026-12-26",
+   "away": "WAS",
+   "home": "MIN",
+   "line_home": -7.0,
+   "p_home": 0.6972
   }
  ],
  "ratings": {

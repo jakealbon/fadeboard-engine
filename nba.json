@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-15T12:02:46Z",
+ "asof": "2026-12-16T06:08:31Z",
  "version": "nba-1",
  "coef": [
   -0.524,
@@ -219,6 +219,150 @@
    "home": "DEN",
    "line_home": -0.8,
    "p_home": 0.5227,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910133",
+   "date": "2026-12-19T00:00Z",
+   "away": "OKC",
+   "home": "CHA",
+   "line_home": 4.0,
+   "p_home": 0.3869,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910135",
+   "date": "2026-12-19T00:00Z",
+   "away": "NY",
+   "home": "WSH",
+   "line_home": 9.9,
+   "p_home": 0.2386,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910139",
+   "date": "2026-12-19T00:00Z",
+   "away": "GS",
+   "home": "TOR",
+   "line_home": -2.1,
+   "p_home": 0.5611,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910136",
+   "date": "2026-12-19T00:30Z",
+   "away": "UTAH",
+   "home": "BOS",
+   "line_home": -15.3,
+   "p_home": 0.8645,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910137",
+   "date": "2026-12-19T00:30Z",
+   "away": "ORL",
+   "home": "BKN",
+   "line_home": 5.4,
+   "p_home": 0.3486,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910138",
+   "date": "2026-12-19T00:30Z",
+   "away": "CLE",
+   "home": "DET",
+   "line_home": -7.4,
+   "p_home": 0.703,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910134",
+   "date": "2026-12-19T01:00Z",
+   "away": "LAC",
+   "home": "MIA",
+   "line_home": -8.5,
+   "p_home": 0.7296,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910140",
+   "date": "2026-12-19T01:00Z",
+   "away": "HOU",
+   "home": "MEM",
+   "line_home": 2.6,
+   "p_home": 0.4266,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910141",
+   "date": "2026-12-19T01:00Z",
+   "away": "PHX",
+   "home": "MIL",
+   "line_home": 5.0,
+   "p_home": 0.3596,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910142",
+   "date": "2026-12-19T01:00Z",
+   "away": "LAL",
+   "home": "MIN",
+   "line_home": -2.7,
+   "p_home": 0.576,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910143",
+   "date": "2026-12-19T01:00Z",
+   "away": "SAC",
+   "home": "NO",
+   "line_home": -5.7,
+   "p_home": 0.6591,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910144",
+   "date": "2026-12-19T01:00Z",
+   "away": "CHI",
+   "home": "SA",
+   "line_home": -14.0,
+   "p_home": 0.843,
    "missing": [
     0.0,
     0.0
