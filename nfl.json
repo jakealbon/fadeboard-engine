@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-17T19:45:54Z",
+ "asof": "2026-12-18T00:39:02Z",
  "version": "nfl-1",
  "coef": [
   0.1,
@@ -286,6 +286,15 @@
    "home": "DAL",
    "line_home": 6.7,
    "p_home": 0.3098
+  },
+  {
+   "espn": "401873155",
+   "game_id": "2026_16_NYG_DET",
+   "gameday": "2026-12-28",
+   "away": "NYG",
+   "home": "DET",
+   "line_home": -8.3,
+   "p_home": 0.7304
   }
  ],
  "ratings": {
