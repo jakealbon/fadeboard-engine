@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-20T05:07:21Z",
+ "asof": "2026-12-20T12:24:50Z",
  "version": "nfl-1",
  "coef": [
   0.104,
@@ -131,8 +131,8 @@
    "gameday": "2026-12-24",
    "away": "HOU",
    "home": "PHI",
-   "line_home": 5.5,
-   "p_home": 0.3429
+   "line_home": 5.4,
+   "p_home": 0.3447
   },
   {
    "espn": "401873141",
@@ -140,8 +140,8 @@
    "gameday": "2026-12-25",
    "away": "GB",
    "home": "CHI",
-   "line_home": -6.5,
-   "p_home": 0.6846
+   "line_home": -6.3,
+   "p_home": 0.6802
   },
   {
    "espn": "401873142",
@@ -149,8 +149,8 @@
    "gameday": "2026-12-25",
    "away": "BUF",
    "home": "DEN",
-   "line_home": 2.6,
-   "p_home": 0.4236
+   "line_home": 2.4,
+   "p_home": 0.4291
   },
   {
    "espn": "401873143",
@@ -158,8 +158,8 @@
    "gameday": "2026-12-25",
    "away": "LA",
    "home": "SEA",
-   "line_home": -4.5,
-   "p_home": 0.63
+   "line_home": -4.4,
+   "p_home": 0.6281
   },
   {
    "espn": "401873145",
