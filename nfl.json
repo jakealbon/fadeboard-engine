@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-24T18:47:58Z",
+ "asof": "2026-12-25T01:22:23Z",
  "version": "nfl-1",
  "coef": [
   0.127,
@@ -286,6 +286,15 @@
    "home": "SF",
    "line_home": -16.3,
    "p_home": 0.8868
+  },
+  {
+   "espn": "401873171",
+   "game_id": "2026_17_HOU_GB",
+   "gameday": "2027-01-04",
+   "away": "HOU",
+   "home": "GB",
+   "line_home": -3.2,
+   "p_home": 0.5926
   }
  ],
  "ratings": {
