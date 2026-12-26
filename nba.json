@@ -1,25 +1,13 @@
 {
- "asof": "2026-12-26T17:43:03Z",
+ "asof": "2026-12-26T21:55:41Z",
  "version": "nba-1",
  "coef": [
-  -0.541,
-  1.357,
-  -0.255
+  -0.536,
+  1.356,
+  -0.254
  ],
  "sd": 13.94,
  "games": [
-  {
-   "espn": "401910187",
-   "date": "2026-12-26T18:00Z",
-   "away": "POR",
-   "home": "WSH",
-   "line_home": 5.7,
-   "p_home": 0.3407,
-   "missing": [
-    0.0,
-    0.0
-   ]
-  },
   {
    "espn": "401910188",
    "date": "2026-12-26T20:30Z",
@@ -38,7 +26,7 @@
    "away": "IND",
    "home": "UTAH",
    "line_home": 3.2,
-   "p_home": 0.4104,
+   "p_home": 0.4106,
    "missing": [
     0.0,
     0.0
@@ -49,7 +37,7 @@
    "date": "2026-12-26T23:00Z",
    "away": "NO",
    "home": "BKN",
-   "line_home": -4.0,
+   "line_home": -4.1,
    "p_home": 0.6143,
    "missing": [
     0.0,
@@ -62,7 +50,7 @@
    "away": "TOR",
    "home": "ORL",
    "line_home": -3.6,
-   "p_home": 0.6015,
+   "p_home": 0.6016,
    "missing": [
     0.0,
     0.0
@@ -74,7 +62,7 @@
    "away": "DET",
    "home": "CHI",
    "line_home": 2.8,
-   "p_home": 0.4191,
+   "p_home": 0.4193,
    "missing": [
     0.0,
     0.0
@@ -98,7 +86,7 @@
    "away": "MEM",
    "home": "LAC",
    "line_home": 4.3,
-   "p_home": 0.3779,
+   "p_home": 0.3781,
    "missing": [
     0.0,
     0.0
@@ -121,8 +109,8 @@
    "date": "2026-12-27T23:00Z",
    "away": "WSH",
    "home": "CLE",
-   "line_home": -8.8,
-   "p_home": 0.7361,
+   "line_home": -10.7,
+   "p_home": 0.7776,
    "missing": [
     0.0,
     0.0
@@ -170,7 +158,7 @@
    "away": "UTAH",
    "home": "SAC",
    "line_home": 1.6,
-   "p_home": 0.4535,
+   "p_home": 0.4537,
    "missing": [
     0.0,
     0.0
@@ -181,8 +169,8 @@
    "date": "2026-12-28T00:00Z",
    "away": "POR",
    "home": "DET",
-   "line_home": -4.4,
-   "p_home": 0.6247,
+   "line_home": -7.4,
+   "p_home": 0.7028,
    "missing": [
     0.0,
     0.0
@@ -218,7 +206,7 @@
    "away": "MIN",
    "home": "GS",
    "line_home": 3.8,
-   "p_home": 0.3919,
+   "p_home": 0.3921,
    "missing": [
     0.0,
     0.0
@@ -230,7 +218,7 @@
    "away": "PHI",
    "home": "LAC",
    "line_home": 4.0,
-   "p_home": 0.3859,
+   "p_home": 0.386,
    "missing": [
     0.0,
     0.0
@@ -266,7 +254,7 @@
    "away": "CLE",
    "home": "BOS",
    "line_home": -10.3,
-   "p_home": 0.7704,
+   "p_home": 0.7703,
    "missing": [
     0.0,
     0.0
@@ -290,7 +278,7 @@
    "away": "MIN",
    "home": "DEN",
    "line_home": -0.9,
-   "p_home": 0.5249,
+   "p_home": 0.525,
    "missing": [
     0.0,
     0.0
