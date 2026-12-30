@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-30T17:04:26Z",
+ "asof": "2026-12-30T23:41:14Z",
  "version": "nba-1",
  "coef": [
   -0.542,
@@ -255,6 +255,30 @@
    "home": "UTAH",
    "line_home": 12.3,
    "p_home": 0.1888,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910241",
+   "date": "2027-01-02T18:00Z",
+   "away": "CLE",
+   "home": "CHA",
+   "line_home": -2.6,
+   "p_home": 0.5727,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910242",
+   "date": "2027-01-02T22:00Z",
+   "away": "NY",
+   "home": "DEN",
+   "line_home": -1.7,
+   "p_home": 0.5482,
    "missing": [
     0.0,
     0.0
