@@ -1,128 +1,20 @@
 {
- "asof": "2026-12-29T23:43:41Z",
+ "asof": "2026-12-30T06:37:38Z",
  "version": "nba-1",
  "coef": [
-  -0.539,
-  1.358,
+  -0.542,
+  1.359,
   -0.251
  ],
- "sd": 13.93,
+ "sd": 13.94,
  "games": [
-  {
-   "espn": "401910211",
-   "date": "2026-12-30T00:00Z",
-   "away": "CHI",
-   "home": "ATL",
-   "line_home": -5.8,
-   "p_home": 0.662,
-   "missing": [
-    0.0,
-    0.0
-   ]
-  },
-  {
-   "espn": "401910212",
-   "date": "2026-12-30T00:00Z",
-   "away": "ORL",
-   "home": "CHA",
-   "line_home": -1.0,
-   "p_home": 0.528,
-   "missing": [
-    0.0,
-    0.0
-   ]
-  },
-  {
-   "espn": "401910213",
-   "date": "2026-12-30T00:00Z",
-   "away": "LAC",
-   "home": "IND",
-   "line_home": -6.9,
-   "p_home": 0.6886,
-   "missing": [
-    0.0,
-    0.0
-   ]
-  },
-  {
-   "espn": "401910214",
-   "date": "2026-12-30T01:00Z",
-   "away": "MIA",
-   "home": "DAL",
-   "line_home": -2.4,
-   "p_home": 0.5681,
-   "missing": [
-    0.0,
-    0.0
-   ]
-  },
-  {
-   "espn": "401910215",
-   "date": "2026-12-30T01:00Z",
-   "away": "SA",
-   "home": "MEM",
-   "line_home": 5.9,
-   "p_home": 0.3363,
-   "missing": [
-    0.0,
-    0.0
-   ]
-  },
-  {
-   "espn": "401910216",
-   "date": "2026-12-30T01:00Z",
-   "away": "MIL",
-   "home": "OKC",
-   "line_home": -14.8,
-   "p_home": 0.8558,
-   "missing": [
-    0.0,
-    0.0
-   ]
-  },
-  {
-   "espn": "401910217",
-   "date": "2026-12-30T03:00Z",
-   "away": "BKN",
-   "home": "POR",
-   "line_home": -6.5,
-   "p_home": 0.6798,
-   "missing": [
-    0.0,
-    0.0
-   ]
-  },
-  {
-   "espn": "401910218",
-   "date": "2026-12-30T03:00Z",
-   "away": "PHI",
-   "home": "SAC",
-   "line_home": 8.5,
-   "p_home": 0.2708,
-   "missing": [
-    0.0,
-    0.0
-   ]
-  },
-  {
-   "espn": "401910219",
-   "date": "2026-12-30T03:30Z",
-   "away": "HOU",
-   "home": "LAL",
-   "line_home": -0.2,
-   "p_home": 0.5044,
-   "missing": [
-    0.0,
-    0.0
-   ]
-  },
   {
    "espn": "401910220",
    "date": "2026-12-31T00:00Z",
    "away": "NO",
    "home": "DET",
    "line_home": -12.9,
-   "p_home": 0.8231,
+   "p_home": 0.8233,
    "missing": [
     0.0,
     0.0
@@ -133,7 +25,7 @@
    "date": "2026-12-31T00:30Z",
    "away": "WSH",
    "home": "TOR",
-   "line_home": -7.1,
+   "line_home": -7.2,
    "p_home": 0.6961,
    "missing": [
     0.0,
@@ -145,8 +37,8 @@
    "date": "2026-12-31T01:00Z",
    "away": "BOS",
    "home": "CHI",
-   "line_home": 8.5,
-   "p_home": 0.2708,
+   "line_home": 11.0,
+   "p_home": 0.2142,
    "missing": [
     0.0,
     0.0
@@ -157,8 +49,8 @@
    "date": "2026-12-31T02:00Z",
    "away": "PHI",
    "home": "PHX",
-   "line_home": -0.9,
-   "p_home": 0.527,
+   "line_home": -2.8,
+   "p_home": 0.5802,
    "missing": [
     0.0,
     0.0
@@ -170,7 +62,7 @@
    "away": "NY",
    "home": "UTAH",
    "line_home": 6.4,
-   "p_home": 0.3227,
+   "p_home": 0.3224,
    "missing": [
     0.0,
     0.0
@@ -181,8 +73,8 @@
    "date": "2026-12-31T03:00Z",
    "away": "HOU",
    "home": "GS",
-   "line_home": 5.8,
-   "p_home": 0.3389,
+   "line_home": 2.8,
+   "p_home": 0.4201,
    "missing": [
     0.0,
     0.0
@@ -193,8 +85,8 @@
    "date": "2026-12-31T18:00Z",
    "away": "SA",
    "home": "CHA",
-   "line_home": 7.1,
-   "p_home": 0.3056,
+   "line_home": 6.9,
+   "p_home": 0.3112,
    "missing": [
     0.0,
     0.0
@@ -205,8 +97,8 @@
    "date": "2026-12-31T20:00Z",
    "away": "MIL",
    "home": "ATL",
-   "line_home": -12.7,
-   "p_home": 0.8182,
+   "line_home": -12.9,
+   "p_home": 0.8219,
    "missing": [
     0.0,
     0.0
@@ -217,8 +109,8 @@
    "date": "2026-12-31T20:00Z",
    "away": "LAC",
    "home": "CLE",
-   "line_home": -7.7,
-   "p_home": 0.7103,
+   "line_home": -7.8,
+   "p_home": 0.7128,
    "missing": [
     0.0,
     0.0
@@ -229,8 +121,8 @@
    "date": "2026-12-31T20:00Z",
    "away": "ORL",
    "home": "IND",
-   "line_home": -0.1,
-   "p_home": 0.5018,
+   "line_home": -0.8,
+   "p_home": 0.5224,
    "missing": [
     0.0,
     0.0
@@ -253,8 +145,8 @@
    "date": "2026-12-31T23:00Z",
    "away": "BKN",
    "home": "SAC",
-   "line_home": 2.9,
-   "p_home": 0.4172,
+   "line_home": 3.2,
+   "p_home": 0.4093,
    "missing": [
     0.0,
     0.0
@@ -265,8 +157,8 @@
    "date": "2027-01-01T01:00Z",
    "away": "LAL",
    "home": "NO",
-   "line_home": 9.4,
-   "p_home": 0.2497,
+   "line_home": 10.0,
+   "p_home": 0.2368,
    "missing": [
     0.0,
     0.0
@@ -277,8 +169,8 @@
    "date": "2027-01-01T01:00Z",
    "away": "MIA",
    "home": "OKC",
-   "line_home": -5.6,
-   "p_home": 0.6569,
+   "line_home": -6.2,
+   "p_home": 0.6709,
    "missing": [
     0.0,
     0.0
@@ -290,7 +182,7 @@
    "away": "NY",
    "home": "PHX",
    "line_home": 0.9,
-   "p_home": 0.4745,
+   "p_home": 0.4744,
    "missing": [
     0.0,
     0.0
@@ -301,8 +193,68 @@
    "date": "2027-01-01T22:00Z",
    "away": "SA",
    "home": "WSH",
-   "line_home": 13.8,
-   "p_home": 0.1615,
+   "line_home": 14.2,
+   "p_home": 0.1545,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910236",
+   "date": "2027-01-02T00:30Z",
+   "away": "ORL",
+   "home": "DET",
+   "line_home": -5.2,
+   "p_home": 0.6463,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910237",
+   "date": "2027-01-02T00:30Z",
+   "away": "LAC",
+   "home": "TOR",
+   "line_home": -6.4,
+   "p_home": 0.6781,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910238",
+   "date": "2027-01-02T01:00Z",
+   "away": "PHI",
+   "home": "MIL",
+   "line_home": 8.3,
+   "p_home": 0.2758,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910239",
+   "date": "2027-01-02T01:30Z",
+   "away": "DAL",
+   "home": "HOU",
+   "line_home": -5.6,
+   "p_home": 0.6566,
+   "missing": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "espn": "401910240",
+   "date": "2027-01-02T02:30Z",
+   "away": "BOS",
+   "home": "UTAH",
+   "line_home": 12.3,
+   "p_home": 0.1888,
    "missing": [
     0.0,
     0.0
