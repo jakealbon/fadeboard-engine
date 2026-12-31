@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-30T23:39:49Z",
+ "asof": "2026-12-31T06:29:46Z",
  "version": "nfl-1",
  "coef": [
   0.165,
@@ -151,6 +151,150 @@
    "home": "GB",
    "line_home": -2.4,
    "p_home": 0.5691
+  },
+  {
+   "espn": "401873172",
+   "game_id": "2026_18_ATL_CAR",
+   "gameday": "2027-01-10",
+   "away": "ATL",
+   "home": "CAR",
+   "line_home": -9.7,
+   "p_home": 0.763
+  },
+  {
+   "espn": "401873173",
+   "game_id": "2026_18_CHI_MIN",
+   "gameday": "2027-01-10",
+   "away": "CHI",
+   "home": "MIN",
+   "line_home": 1.6,
+   "p_home": 0.4519
+  },
+  {
+   "espn": "401873174",
+   "game_id": "2026_18_CLE_CIN",
+   "gameday": "2027-01-10",
+   "away": "CLE",
+   "home": "CIN",
+   "line_home": -6.5,
+   "p_home": 0.684
+  },
+  {
+   "espn": "401873175",
+   "game_id": "2026_18_DAL_WAS",
+   "gameday": "2027-01-10",
+   "away": "DAL",
+   "home": "WAS",
+   "line_home": -4.0,
+   "p_home": 0.6152
+  },
+  {
+   "espn": "401873176",
+   "game_id": "2026_18_DET_GB",
+   "gameday": "2027-01-10",
+   "away": "DET",
+   "home": "GB",
+   "line_home": 2.5,
+   "p_home": 0.4279
+  },
+  {
+   "espn": "401873177",
+   "game_id": "2026_18_JAX_IND",
+   "gameday": "2027-01-10",
+   "away": "JAX",
+   "home": "IND",
+   "line_home": 10.2,
+   "p_home": 0.2243
+  },
+  {
+   "espn": "401873179",
+   "game_id": "2026_18_LAC_DEN",
+   "gameday": "2027-01-10",
+   "away": "LAC",
+   "home": "DEN",
+   "line_home": -9.4,
+   "p_home": 0.7568
+  },
+  {
+   "espn": "401873178",
+   "game_id": "2026_18_LV_KC",
+   "gameday": "2027-01-10",
+   "away": "LV",
+   "home": "KC",
+   "line_home": -12.1,
+   "p_home": 0.8143
+  },
+  {
+   "espn": "401873180",
+   "game_id": "2026_18_MIA_NE",
+   "gameday": "2027-01-10",
+   "away": "MIA",
+   "home": "NE",
+   "line_home": -10.6,
+   "p_home": 0.7836
+  },
+  {
+   "espn": "401873181",
+   "game_id": "2026_18_NYJ_BUF",
+   "gameday": "2027-01-10",
+   "away": "NYJ",
+   "home": "BUF",
+   "line_home": -11.1,
+   "p_home": 0.7943
+  },
+  {
+   "espn": "401873182",
+   "game_id": "2026_18_PHI_NYG",
+   "gameday": "2027-01-10",
+   "away": "PHI",
+   "home": "NYG",
+   "line_home": -7.2,
+   "p_home": 0.7024
+  },
+  {
+   "espn": "401873183",
+   "game_id": "2026_18_PIT_BAL",
+   "gameday": "2027-01-10",
+   "away": "PIT",
+   "home": "BAL",
+   "line_home": -0.6,
+   "p_home": 0.5187
+  },
+  {
+   "espn": "401873185",
+   "game_id": "2026_18_SEA_LA",
+   "gameday": "2027-01-10",
+   "away": "SEA",
+   "home": "LA",
+   "line_home": 1.9,
+   "p_home": 0.4451
+  },
+  {
+   "espn": "401873184",
+   "game_id": "2026_18_SF_ARI",
+   "gameday": "2027-01-10",
+   "away": "SF",
+   "home": "ARI",
+   "line_home": 15.5,
+   "p_home": 0.1256
+  },
+  {
+   "espn": "401873186",
+   "game_id": "2026_18_TB_NO",
+   "gameday": "2027-01-10",
+   "away": "TB",
+   "home": "NO",
+   "line_home": -0.7,
+   "p_home": 0.5203
+  },
+  {
+   "espn": "401873187",
+   "game_id": "2026_18_TEN_HOU",
+   "gameday": "2027-01-10",
+   "away": "TEN",
+   "home": "HOU",
+   "line_home": -9.9,
+   "p_home": 0.7674
   }
  ],
  "ratings": {
